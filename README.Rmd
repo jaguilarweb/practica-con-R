@@ -1,0 +1,6 @@
+---
+title: "README"
+output: html_document
+---
+
+Proyecto de R para estadística
