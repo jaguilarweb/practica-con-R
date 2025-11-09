@@ -1,0 +1,10 @@
+---
+title: "comandos"
+output: html_document
+---
+
+Consola:
+ 
+source("nombre_del_script.R")  => Ejecutar un archivo
+getwd()                       => Obtener el directorio actual
+setwd("ruta/a/tu/directorio") => Moverse al directorio determinado

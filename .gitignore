@@ -1,0 +1,112 @@
+# =======================================
+# PROYECTO R con renv
+# =======================================
+
+# Archivos de entorno
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+.Rproj.user/
+
+
+# Archivos temporales o de sesión
+*.RDataTmp
+*.Rout
+*.Rout.save
+*.Rout.fail
+*.Rhistory
+*.Rproj.user
+*.Rapp.history
+*.Ruserdata
+.Renviron
+.Rprofile
+
+# Archivos de compilación o renderizados
+*.utf8.md
+*.knit.md
+*.nb.html
+*.html
+*.pdf
+*.docx
+*.log
+*.aux
+*.out
+*.tex
+*.synctex.gz
+
+# Archivos intermedios de knitr / rmarkdown
+*_cache/
+_cache/
+*.knit.md
+*.utf8.md
+*.RData
+*.Rout
+*.tex
+*.pdf
+*.docx
+
+# Archivos de datos temporales o exportados
+*.csv~
+*.bak
+*.tmp
+*.zip
+*.tar.gz
+*.rds
+*.rda
+
+# Archivos de entorno RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user
+
+
+# =======================================
+# renv: mantener solo el lockfile y el .Rprofile
+# =======================================
+# Cache local de paquetes (no versionar)
+renv/library/
+renv/staging/
+renv/python/
+renv/profiles/
+
+
+# Mantener (importante para reproducibilidad)
+!renv.lock
+!.Rprofile
+
+# =======================================
+# Archivos de sistemas operativos / IDE
+# =======================================
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# VSCode / otros IDEs
+.vscode/
+.idea/
+*.swp
+
+# =======================================
+# Archivos de salida o resultados
+# =======================================
+output/
+results/
+figures/
+plots/
+exports/
+reports/
+data/output/
+
+# =======================================
+# Archivos de data raw (opcional)
+# =======================================
+*.xls
